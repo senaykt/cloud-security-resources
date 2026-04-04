@@ -24,6 +24,9 @@ O objetivo principal desta seleção é reunir **ferramentas ativamente mantidas
 | [Azure Resource Configuration Scanner](https://github.com/mertyeter/az-resource-config-scanner) | Script em PowerShell para escanear e coletar configurações relacionadas à segurança em recursos Azure |
 | [YES3 Scanner](https://github.com/FogSecurity/yes3-scanner) | Scanner de segurança para Amazon S3 com foco em controle de acesso e proteção contra ransomware |
 | [Finders Keypers](https://github.com/FogSecurity/finders-keypers) | Ferramenta para análise de uso de chaves AWS KMS e avaliação de blast radius |
+| [CloudRec](https://github.com/antgroup/CloudRec) | Plataforma open source de CSPM multi-cloud com framework escalável de coleta de ativos e engine de regras baseada em OPA |
+| [Paladin Cloud CE](https://github.com/PaladinCloud/CE) | Plataforma open source de cloud security para descoberta de ativos, visualização de controles e monitoramento de riscos, vulnerabilidades e misconfigurations em ambientes multi-cloud e híbridos |
+| [cnspec](https://github.com/mondoohq/cnspec) | Ferramenta open source de segurança e compliance cloud-native para avaliar vulnerabilidades e misconfigurations em cloud, Kubernetes, containers, SaaS, APIs e IaC |
 
 ---
 
@@ -38,7 +41,7 @@ O objetivo principal desta seleção é reunir **ferramentas ativamente mantidas
 | [CloudBrute](https://github.com/0xsha/cloudbrute) | Ferramenta de enumeração de recursos em nuvem |
 | [aws-whoami-golang](https://github.com/benkehoe/aws-whoami-golang) | Ferramenta para identificar a conta e a identidade AWS em uso |
 | [cognito-scanner](https://github.com/padok-team/cognito-scanner) | Script para exploração de ataques em Amazon Cognito, como Account Oracle e Privilege Escalation |
-| [EscalateGPT](https://github.com/padok-team/cognito-scanner) | Ferramenta baseada em IA para descoberta de oportunidades de escalonamento de privilégios em configurações IAM da AWS |
+| [EscalateGPT](https://github.com/tenable/EscalateGPT) | Ferramenta baseada em IA para descoberta de oportunidades de escalonamento de privilégios em configurações IAM da AWS e Azure |
 | [surf](https://github.com/assetnote/surf) | Exploração e escalonamento de vulnerabilidades SSRF em ambientes cloud modernos |
 | [Halberd](https://github.com/vectra-ai-research/Halberd) | Ferramenta de ataque multi-cloud para avaliação proativa de defesas em Entra ID, M365, Azure e AWS |
 | [CloudShovel](https://github.com/saw-your-packet/CloudShovel) | Scanner de AMIs públicas ou privadas em busca de arquivos sensíveis e segredos |
@@ -47,6 +50,11 @@ O objetivo principal desta seleção é reunir **ferramentas ativamente mantidas
 | [BucketShield](https://github.com/Permiso-io-tools/Bucket-Shield) | Ferramenta open source para simular e detectar ações que possam interromper o fluxo de logs do AWS CloudTrail |
 | [CloudPEASS](https://github.com/carlospolop/CloudPEASS) | Conjunto de scripts para descoberta de permissões e privilege escalation em AWS, Azure e GCP |
 | [findmytakeover](https://github.com/anirudhbiyani/findmytakeover) | Detecção de domínios pendentes (dangling domains) em ambientes multi-cloud |
+| [Cloudsplaining](https://github.com/salesforce/cloudsplaining) | Ferramenta para avaliação de segurança em políticas IAM da AWS, identificando violações de least privilege e gerando relatórios priorizados |
+| [PMapper](https://github.com/nccgroup/pmapper) | Ferramenta para modelar identidades IAM da AWS como grafos e identificar caminhos de privilege escalation e acesso alternativo a recursos |
+| [CloudHunter](https://github.com/belane/CloudHunter) | Ferramenta para descoberta de buckets e storages expostos em AWS, Azure, Alibaba Cloud e Google Cloud |
+| [S3Scanner](https://github.com/sa7mon/s3scanner) | Scanner para identificar buckets S3 e outros storages compatíveis expostos ou mal configurados |
+| [IAMActionHunter](https://github.com/RhinoSecurityLabs/IAMActionHunter) | Ferramenta para consultar ações IAM e investigar manualmente permissões com potencial ofensivo ou de privilege escalation |
 
 ---
 
@@ -59,6 +67,8 @@ O objetivo principal desta seleção é reunir **ferramentas ativamente mantidas
 | [iam-vulnerable](https://github.com/BishopFox/iam-vulnerable) | Playground de privilege escalation em IAM utilizando Terraform |
 | [Cloud Hunting Games](https://www.cloudhuntinggames.com) | CTF focado em Incident Response em ambientes cloud |
 | [cloudbreachsim](https://cloudbreachsim.senayakut.com/) | Simulador interativo de cenários de ataque e defesa em nuvem |
+| [CloudGoat](https://github.com/RhinoSecurityLabs/cloudgoat) | Plataforma “vulnerable by design” da Rhino Security Labs para treinamento prático em cenários de ataque e defesa na AWS |
+| [TerraGoat](https://github.com/bridgecrewio/terragoat) | Repositório Terraform vulnerável por design para aprendizado de misconfigurations e práticas de Cloud DevSecOps |
 
 ---
 
@@ -75,6 +85,8 @@ O objetivo principal desta seleção é reunir **ferramentas ativamente mantidas
 | [RansomWhen](https://github.com/Permiso-io-tools/RansomWhen) | Detecção de riscos de ransomware em S3 utilizando KMS |
 | [TrailAlerts](https://github.com/adanalvarez/TrailAlerts) | Ferramenta serverless nativa da AWS para detecção de eventos baseada em regras |
 | [iam-lens](https://github.com/cloud-copilot/iam-lens) | Visibilidade de permissões IAM em contas e organizações AWS |
+| [Matano](https://github.com/matanolabs/matano) | Data lake de segurança open source para threat hunting, detecção e resposta em ambientes AWS |
+| [Suzaku](https://github.com/Yamato-Security/suzaku) | Ferramenta de threat hunting e geração rápida de timelines forenses para logs em nuvem, com suporte a detecções Sigma em CloudTrail |
 
 ---
 
@@ -88,7 +100,9 @@ O objetivo principal desta seleção é reunir **ferramentas ativamente mantidas
 | [Terrascan](https://github.com/tenable/terrascan) | Detecção de violações de segurança e compliance em IaC antes do provisionamento |
 | [tfsec](https://github.com/aquasecurity/tfsec) | Scanner de segurança para código Terraform |
 | [tfprovidercheck](https://github.com/suzuki-shunsuke/tfprovidercheck) | CLI para prevenção de execução de providers Terraform maliciosos |
-| [terraform-iam-policy-validator]() | Ferramenta de linha de comando para validação de políticas IAM definidas em templates Terraform |
+| [terraform-iam-policy-validator](https://github.com/awslabs/terraform-iam-policy-validator) | Ferramenta de linha de comando para validação de políticas IAM definidas em templates Terraform |
+| [Conftest](https://github.com/open-policy-agent/conftest) | Ferramenta para criação de testes de políticas em arquivos de configuração estruturados, incluindo Terraform, Kubernetes e Serverless, com OPA/Rego |
+| [Trivy](https://github.com/aquasecurity/trivy) | Scanner versátil para vulnerabilidades, segredos e misconfigurations em imagens, repositórios, Kubernetes e infraestrutura como código |
 
 ---
 
